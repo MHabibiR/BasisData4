@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basis Data</title>
+    <link rel="stylesheet" href="Database.css">
+</head>
+<body>
+    <div class="tugas">
+        <h1>Tugas Basis Data</h1>
+        <p>Ini adalah tugas untuk mata kuliah Basis Data.</p>
+        <p>Nama: Muhammad Habibi Rahman <br>NIM: 24416255201005 <br> Kelas: IF24E</p>
+        <button><a href="https://ubpkarawang.ac.id/">Kunjungi UBP Karawang</a></button>
+        <div class="posts">
+            <button><a href="#ERD-intersection">5 ERD Intersection</a></button>
+            <button><a href="#Normalisasi">Normalisasi pada ERD</a></button>
+        </div>
+    </div>
+
+    <div class="ERD-intersection" id="ERD-intersection">
+        <h1>ERD Intersection</h1>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/UsEr4gSzjbQ"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        </div>
+    </div>
+    <div class="Normalisasi" id="Normalisasi">
+        <h1>Apa itu normalisasi pada ERD</h1>
+        <p>Normalisasi pada ERD (Entity Relationship Diagram) adalah proses sistematis untuk mengorganisasi atribut dan entitas dalam basis data agar struktur datanya efisien, konsisten, dan bebas dari redundansi. Tujuan utamanya adalah memastikan bahwa data disimpan secara logis dan tidak terjadi duplikasi atau anomali saat melakukan operasi seperti insert, update, atau delete.</p>
+    </div>
+    <script>
+        // Animasi fade-in saat slide masuk viewport
+        function revealSlides() {
+            const slides = document.querySelectorAll('.tugas, .ERD-intersection, .Normalisasi');
+            const windowHeight = window.innerHeight;
+            slides.forEach(slide => {
+                const slideTop = slide.getBoundingClientRect().top;
+                if (slideTop < windowHeight - 100) {
+                    slide.classList.add('slide-visible');
+                }
+            });
+        }
+        window.addEventListener('scroll', revealSlides);
+        window.addEventListener('load', revealSlides);
+    </script>
+</body>
+</html>
